@@ -1,0 +1,17 @@
+# Core AI & Orchestration
+langchain
+langchain-groq
+langgraph
+pydantic
+pydantic-settings
+python-dotenv
+
+# Web & Networking
+fastapi
+uvicorn
+httpx
+urllib3
+certifi
+
+# Utilities
+jq

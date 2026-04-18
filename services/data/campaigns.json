@@ -1,0 +1,5 @@
+{
+  "CAMP_123": {"id": "CAMP_123", "roas": 1.1, "budget": 12000, "status": "ACTIVE"},
+  "CAMP_999": {"id": "CAMP_999", "roas": 0.8, "budget": 50000, "status": "ACTIVE"},
+  "CAMP_HEALTHY": {"id": "CAMP_HEALTHY", "roas": 2.5, "budget": 5000, "status": "ACTIVE"}
+}

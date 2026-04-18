@@ -1,0 +1,32 @@
+{
+  "audit_CAMP_123_2417": {
+    "messages": [
+      {
+        "type": "system",
+        "content": "You are a Senior AdTech Auditor. You suggest pausing if ROAS < 1.5."
+      },
+      {
+        "type": "human",
+        "content": "Audit this: {'id': 'CAMP_123', 'roas': 1.1, 'budget': 12000, 'status': 'ACTIVE'}"
+      }
+    ],
+    "updated_at": "2026-02-15 11:24:17.651886",
+    "status": "AWAITING_APPROVAL"
+  },
+  "audit_CAMP_999_3537": {
+    "messages": [
+      {
+        "type": "system",
+        "content": "You are a Senior AdTech Auditor. Propose PAUSE if ROAS < 1.5."
+      },
+      {
+        "type": "human",
+        "content": "Review: {'id': 'CAMP_999', 'roas': 1.1, 'budget': 12000}"
+      }
+    ],
+    "updated_at": "2026-02-15 11:35:37.070835",
+    "status": "COMPLETED",
+    "approved_by": "Hao Li (Lead Architect)",
+    "completed_at": "2026-02-15 11:37:26.246143"
+  }
+}
